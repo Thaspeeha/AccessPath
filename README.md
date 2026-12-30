@@ -32,13 +32,13 @@ Built by **Team PyO(n)eers** (Insia, Thaspeeha, Nizalia, Sanjitha) for the **Odo
 
 ## Modules
 
-| Module | Purpose | Depends on |
-|---|---|---|
-| `access_path` | Core: departments, need types, plans and plan lines, readiness engine, roles and record rules, patient medical record, Command Centre dashboard, Readiness Board, reports | `mail`, `contacts`, `calendar` |
-| `access_path_resources` | Rooms, staff, equipment and slots; automatic assignment with row locking; Calendar integration; patient confirmation page; Visit Brief PDF; Find Another Date | `access_path`, `calendar` |
-| `access_path_resolve` | External providers, ranked alternatives, Find Alternatives wizard, propose/approve flow, hourly escalation, automated tests | `access_path`, `access_path_resources`, `mail` |
-| `access_path_ai` | Gemini need suggestions with staff approval, visit briefings, dashboard interpretation, voice input, AI settings | `access_path`, `base_setup` |
-| `access_path_demo` *(optional)* | Synthetic Dubai hospital: users per role, departments, resources, 10 patients, upcoming visits, 8 weeks of history | all four |
+| Module | Built by | Purpose | Depends on |
+|---|---|---|---|
+| `access_path` | Insia | Core: departments, need types, plans and plan lines, readiness engine, roles and record rules, patient medical record, Command Centre dashboard, Readiness Board, reports | `mail`, `contacts`, `calendar` |
+| `access_path_resources` | Nizalia | Rooms, staff, equipment and slots; automatic assignment with row locking; Calendar integration; patient confirmation page; Visit Brief PDF; Find Another Date | `access_path`, `calendar` |
+| `access_path_resolve` | Sanjitha | External providers, ranked alternatives, Find Alternatives wizard, propose/approve flow, hourly escalation, automated tests | `access_path`, `access_path_resources`, `mail` |
+| `access_path_ai` | Thaspeeha | Gemini need suggestions with staff approval, visit briefings, dashboard interpretation, voice input, AI settings | `access_path`, `base_setup` |
+| `access_path_demo` *(optional)* | Whole team | Synthetic Dubai hospital: users per role, departments, resources, 10 patients, upcoming visits, 8 weeks of history | all four |
 
 All modules: version `19.0.1.0.0`, licence LGPL-3. No Enterprise module and no HR app is required.
 
