@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # AccessPath
 
 **Everyone records what patients need. AccessPath proves it was done.**
@@ -209,4 +208,3 @@ Hospitals and clinic groups already running Odoo install AccessPath as an app: a
 ## Licence
 
 LGPL-3, like Odoo Community.
-EOF
